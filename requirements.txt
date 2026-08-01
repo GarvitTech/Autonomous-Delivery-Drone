@@ -1,0 +1,6 @@
+dronekit
+pymavlink
+geopy
+numpy
+face_recognition
+picamera
