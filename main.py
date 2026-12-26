@@ -20,7 +20,7 @@ def connectMyCopter():
   args = parser.parse_args()
 
   connection_string = args.connect
-  baud_rate = 57600     #Match it with the baund rate of the F.C. in the mission planner 
+  baud_rate = 9600     #Match it with the baund rate of the F.C. in the mission planner 
   print("\nConnecting to vehicle on: %s" % connection_string)
   vehicle = connect(connection_string,baud=baud_rate,wait_ready=True)
   return  vehicle
